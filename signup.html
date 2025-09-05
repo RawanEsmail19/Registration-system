@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.5/dist/sweetalert2.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    </head>
+<body>
+    <div class="login container w-50 mt-5">
+        <h1 class="text-center pt-4">Smart Login System</h1>
+        <form id="signUpForm">
+            <div class="name-input mt-3 mb-3">
+                <input type="text" class="form-control" placeholder="Enter your name" id="nameInputReg">
+            </div>
+
+            <div class="email-input mt-3 mb-3">
+                <input type="text" class="form-control" placeholder="Enter your email" id="emailInputReg">
+            </div>
+
+            <div class="pass-input mt-3 mb-3" >
+                <input type="password" class="form-control" autocomplete="off" placeholder="Enter your password" id="passInputReg">
+            </div>
+
+            <p id="errMsg" class="text-danger text-center d-none"></p>
+
+            <button class="btn btn-outline-info mt-3 mb-2 w-100" id="btnSubmitReg" type="submit">Sign Up</button>
+        </form>    
+        <p class="text-center text-white mt-2">You have an account? <a href="index.html" class="text-white">SignIn</a></p>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.5/dist/sweetalert2.all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
